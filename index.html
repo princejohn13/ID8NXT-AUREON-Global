@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ID8NXT | Creative Producer Hiring Assignment</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<strong><i></i>ID8NXT</strong><span class="assignment">Creative Producer Hiring Assignment</span>
+<nav><a href="#overview">Overview</a><a href="#storyboard">Storyboard</a><a href="#production">Production</a></nav>
+</div></header>
+<main class="wrap">
+<section id="storyboard">
+<div class="heading"><h1>Storyboard</h1><small>30 SEC　 /　 16:9　 /　 <span id="count"></span> SHOTS</small></div>
+<div class="desk">
+<div id="player">
+<div class="screen">
+<div class="guide"></div>
+<div class="empty"><b id="frame"></b><small>FRAME PLACEHOLDER</small></div>
+<div id="media"></div>
+<img id="sheet" hidden alt="">
+</div>
+<div class="transport">
+<input type="range" aria-label="Timeline in seconds" id="seek" min="0" max="30" step=".001" value="0">
+<div class="buttons">
+<button id="restart" aria-label="Restart"></button>
+<button id="play" aria-label="Play"></button>
+<time><span id="now"></span> / 00:30.00</time>
+<button id="sound" aria-label="Mute"></button>
+<button id="expand" aria-label="Fullscreen"></button>
+</div></div></div>
+<aside>
+<div class="row"><small>SHOT DETAILS</small><button id="prev" aria-label="Previous shot"></button><button id="next" aria-label="Next shot"></button></div>
+<div class="row"><h2 id="shot"></h2><code id="interval"></code></div>
+<div id="notes"></div>
+</aside></div>
+<div class="heading strip"><small>SHOT SEQUENCE</small><code id="position"></code></div>
+<div id="thumbs"></div>
+</section>
+<section id="overview" hidden><h1>Overview</h1><article id="brief"></article></section>
+<section id="production" hidden><h1>Production</h1><article id="team"></article></section>
+<footer>Creative Director　<b data-director></b><small>PHASE 01</small></footer>
+</main></body></html>
